@@ -45,7 +45,7 @@ export default function Academic() {
       <div className="container">
         <div className="section__meta">
           <span className="section__label">{t('academic.section_label')}</span>
-          <span className="section__index" aria-hidden="true">03</span>
+          <span className="section__index" aria-hidden="true">04</span>
         </div>
         <h2 id="academic-heading" className="section__heading">{t('academic.heading')}</h2>
 

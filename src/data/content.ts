@@ -175,3 +175,4 @@ export const SOCIAL_LINKS = [
 export const EMAIL = 'asadbekxodjayev@webster.edu'
 
 export const CV_PATH = '/docs/Asadbek_Xodjayev_CV.pdf'
+export const CV_WORK_PATH = '/docs/Asadbek_Xodjayev_Work_CV.pdf'

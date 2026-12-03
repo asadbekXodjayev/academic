@@ -5,7 +5,7 @@ import { useAppStore } from '../store/useAppStore'
 import { DEFAULT_LANG, SUPPORTED_LANGS, isValidLang, type Lang } from '../i18n'
 import { CV_PATH } from '../data/content'
 
-const NAV_LINKS = ['about', 'research', 'academic', 'skills', 'work', 'contact'] as const
+const NAV_LINKS = ['about', 'experience', 'research', 'academic', 'skills', 'work', 'contact'] as const
 
 export default function Nav() {
   const { t, i18n } = useTranslation()

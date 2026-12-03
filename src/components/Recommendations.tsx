@@ -28,7 +28,7 @@ export default function Recommendations() {
       <div className="container">
         <div className="section__meta">
           <span className="section__label">{t('rec.section_label')}</span>
-          <span className="section__index" aria-hidden="true">07</span>
+          <span className="section__index" aria-hidden="true">08</span>
         </div>
         <h2 id="rec-heading" className="section__heading">{t('rec.heading')}</h2>
 

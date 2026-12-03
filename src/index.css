@@ -1302,3 +1302,38 @@ a {
   .hero__quick-links { display: none; }
   .contact__socials { gap: 20px; }
 }
+
+/* ── Work experience ── */
+.experience { display: flex; flex-direction: column; }
+.experience__item {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 24px;
+  padding: 28px 0;
+  border-top: 1px solid var(--rule-light);
+}
+.experience__item:first-child { border-top: none; padding-top: 0; }
+.experience__period {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--ink-3);
+  padding-top: 5px;
+}
+.experience__title { font-family: var(--font-display); font-weight: 500; font-size: clamp(17px, 1.8vw, 22px); line-height: 1.25; color: var(--ink); }
+.experience__org {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 4px 0 14px;
+}
+.experience__bullets { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 8px; }
+.experience__bullets li { position: relative; padding-left: 26px; line-height: 1.6; }
+.experience__bullets li::before { content: '—'; position: absolute; left: 0; color: var(--ink-3); }
+.experience__cv { margin-top: 28px; }
+
+@media (max-width: 720px) {
+  .experience__item { grid-template-columns: 1fr; gap: 6px; }
+}

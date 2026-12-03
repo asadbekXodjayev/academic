@@ -23,7 +23,7 @@ export default function Contact() {
       <div className="container">
         <div className="section__meta">
           <span className="section__label">{t('contact.section_label')}</span>
-          <span className="section__index" aria-hidden="true">08</span>
+          <span className="section__index" aria-hidden="true">09</span>
         </div>
         <h2 id="contact-heading" className="section__heading">{t('contact.heading')}</h2>
 

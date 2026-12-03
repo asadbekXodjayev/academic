@@ -33,7 +33,7 @@ export default function Research() {
       <div className="container">
         <div className="section__meta">
           <span className="section__label">{t('research.section_label')}</span>
-          <span className="section__index" aria-hidden="true">02</span>
+          <span className="section__index" aria-hidden="true">03</span>
         </div>
         <h2 id="research-heading" className="section__heading">{t('research.heading')}</h2>
 

@@ -6,7 +6,8 @@
     "work": "Work",
     "contact": "Contact",
     "research": "Research",
-    "cv": "CV"
+    "cv": "CV",
+    "experience": "Experience"
   },
   "hero": {
     "role": "Software Engineer · AI Research",
@@ -156,5 +157,38 @@
   "footer": {
     "built": "Designed and built by Asadbek Xodjayev",
     "year": "2026"
+  },
+  "experience": {
+    "section_label": "Career",
+    "heading": "Work Experience",
+    "tech_label": "Technologies",
+    "download": "Download work CV",
+    "job_mi_period": "Oct 2026 – present",
+    "job_mi_title": "Software Engineer, AI & Data Platform",
+    "job_mi_org": "MetalInvest · Tashkent",
+    "job_mi_b0": "Designed and built an internal data platform that lets the company's AI assistant read live sales and stock data from the CRM (Bitrix24) and the inventory and accounting system (MoySklad). Read-only access is enforced in code and proven by tests.",
+    "job_mi_b1": "Backend in Python 3.14, FastAPI and PostgreSQL with strict typing, import-boundary checks, mocked-API tests and secret scanning in CI. It runs on one VM with Docker Compose.",
+    "job_mi_b2": "Built the management dashboard in Next.js, React, Tailwind and TanStack Query, for desktop, tablet and phone in light and dark themes.",
+    "job_mi_b3": "Turned company rules (what a deal stage, a loss reason or each of the three revenues means) into a reviewed knowledge base and Claude skills in Russian and Uzbek, so the AI answers from definitions instead of guesses.",
+    "job_mi_b4": "Run the work in gated stages with written plans, 18 architecture decision records and a threat model; every milestone goes through security review and verification before it ships.",
+    "job_ic_period": "2026",
+    "job_ic_title": "IT Manager Assistant",
+    "job_ic_org": "InterContinental Tashkent",
+    "job_ic_b0": "Supported staff and guests with IT issues and kept the hotel network and guest Wi-Fi running.",
+    "job_ic_b1": "Worked with the property-management (PMS) and point-of-sale systems.",
+    "job_ic_b2": "Set up and maintained computers, printers and other devices.",
+    "job_dev_period": "2025 – 2026",
+    "job_dev_title": "Software Engineer (contract)",
+    "job_dev_org": "Business and logistics platforms",
+    "job_dev_b0": "Built production React and TypeScript front-ends for a freight marketplace, a logistics platform, a smart-TV streaming app and a US trucking site.",
+    "job_dev_b1": "Integrated REST APIs and designed the state layer with Zustand and Feature-Sliced Design.",
+    "job_dev_b2": "Shipped multi-language interfaces (EN, RU, UZ) and a reusable component library.",
+    "job_dev_b3": "Handled deployment on Vercel and worked directly with clients on scope and delivery.",
+    "job_ita_period": "Mar 2023 – Aug 2025",
+    "job_ita_title": "Web Development Instructor",
+    "job_ita_org": "IT-Academy",
+    "job_ita_b0": "Taught web development from HTML and JavaScript to React to student groups.",
+    "job_ita_b1": "Designed the curriculum and practical assignments.",
+    "job_ita_b2": "Ran weekly code reviews and mentored students on their projects."
   }
 }

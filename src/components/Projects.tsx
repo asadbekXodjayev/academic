@@ -37,7 +37,7 @@ export default function Projects() {
       <div className="container">
         <div className="section__meta">
           <span className="section__label">{t('work.section_label')}</span>
-          <span className="section__index" aria-hidden="true">05</span>
+          <span className="section__index" aria-hidden="true">06</span>
         </div>
         <h2 id="work-heading" className="section__heading">{t('work.heading')}</h2>
 

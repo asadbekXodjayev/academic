@@ -6,7 +6,8 @@
     "work": "Loyihalar",
     "contact": "Aloqa",
     "research": "Tadqiqot",
-    "cv": "CV"
+    "cv": "CV",
+    "experience": "Tajriba"
   },
   "hero": {
     "role": "Dasturiy injiniring · AI tadqiqotlari",
@@ -156,5 +157,38 @@
   "footer": {
     "built": "Asadbek Xodjayev tomonidan yaratildi",
     "year": "2026"
+  },
+  "experience": {
+    "section_label": "Karyera",
+    "heading": "Ish tajribasi",
+    "tech_label": "Texnologiyalar",
+    "download": "Ish CV sini yuklab olish",
+    "job_mi_period": "2026-okt. – hozir",
+    "job_mi_title": "Dasturiy ta’minot muhandisi, ma’lumotlar va AI platformasi",
+    "job_mi_org": "MetalInvest · Toshkent",
+    "job_mi_b0": "Kompaniyaning AI yordamchisi CRM (Bitrix24) va hisob tizimi (MoySklad) dan savdo va qoldiq ma’lumotlarini jonli o‘qiy oladigan ichki ma’lumotlar platformasini loyihalab yaratdim. Faqat o‘qish huquqi kodda ta’minlangan va testlar bilan isbotlangan.",
+    "job_mi_b1": "Backend Python 3.14, FastAPI va PostgreSQL da: qat’iy tiplash, import chegaralari tekshiruvi, API ni taqlid qiluvchi testlar va CI da sirlarni qidirish. Bitta VM da Docker Compose bilan ishlaydi.",
+    "job_mi_b2": "Rahbariyat uchun boshqaruv panelini Next.js, React, Tailwind va TanStack Query da kompyuter, planshet va telefon uchun, yorug‘ va qorong‘i mavzularda yaratdim.",
+    "job_mi_b3": "Kompaniya qoidalarini (bitim bosqichi, rad etish sababi va uchta tushumning har biri nimani anglatishi) rus va o‘zbek tillarida tekshirilgan bilimlar bazasi va Claude ko‘nikmalariga aylantirdim, shunda AI taxmin bilan emas, ta’riflar bo‘yicha javob beradi.",
+    "job_mi_b4": "Ishni bosqichma-bosqich tasdiqlash bilan olib boraman: yozma rejalar, 18 ta arxitektura qarori yozuvi va tahdid modeli; har bir bosqich chiqarishdan oldin xavfsizlik tekshiruvi va verifikatsiyadan o‘tadi.",
+    "job_ic_period": "2026",
+    "job_ic_title": "IT menejer yordamchisi",
+    "job_ic_org": "InterContinental Toshkent",
+    "job_ic_b0": "Xodimlar va mehmonlarga IT muammolarida yordam berdim, mehmonxona tarmog‘i va mehmonlar Wi-Fi sini ishlatib turdim.",
+    "job_ic_b1": "Mehmonxonani boshqarish (PMS) va kassa (POS) tizimlari bilan ishladim.",
+    "job_ic_b2": "Kompyuterlar, printerlar va boshqa qurilmalarni sozladim va qo‘llab-quvvatladim.",
+    "job_dev_period": "2025 – 2026",
+    "job_dev_title": "Dasturiy ta’minot muhandisi (shartnoma)",
+    "job_dev_org": "Biznes va logistika platformalari",
+    "job_dev_b0": "Yuk birjasi, logistika platformasi, Smart TV ilovasi va AQSh yuk tashish sayti uchun React va TypeScript da ishlab chiqarish darajasidagi interfeyslar yaratdim.",
+    "job_dev_b1": "REST API larni integratsiya qildim va holat qatlamini Zustand va Feature-Sliced Design bilan qurdim.",
+    "job_dev_b2": "Ko‘p tilli interfeyslar (EN, RU, UZ) va qayta ishlatiladigan komponentlar kutubxonasini chiqardim.",
+    "job_dev_b3": "Vercel ga joylashtirdim va mijozlar bilan hajm va muddatlarni bevosita kelishdim.",
+    "job_ita_period": "2023-mart – 2025-avg.",
+    "job_ita_title": "Veb-dasturlash o‘qituvchisi",
+    "job_ita_org": "IT-Academy",
+    "job_ita_b0": "Talabalar guruhlariga HTML va JavaScript dan React gacha veb-dasturlashni o‘rgatdim.",
+    "job_ita_b1": "O‘quv dasturi va amaliy topshiriqlarni ishlab chiqdim.",
+    "job_ita_b2": "Haftalik kod ko‘rib chiqishlarini o‘tkazdim va talabalarga loyihalarida yo‘l-yo‘riq ko‘rsatdim."
   }
 }

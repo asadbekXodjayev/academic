@@ -34,7 +34,7 @@ export default function Timeline() {
       <div className="container">
         <div className="section__meta">
           <span className="section__label">{t('timeline.section_label')}</span>
-          <span className="section__index" aria-hidden="true">06</span>
+          <span className="section__index" aria-hidden="true">07</span>
         </div>
         <h2 id="timeline-heading" className="section__heading">{t('timeline.heading')}</h2>
 
